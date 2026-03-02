@@ -1,0 +1,76 @@
+
+body {
+    background-color: rgb(233, 229, 229);
+    padding: 40px;
+}
+
+.header-title {
+    color: lightsalmon;
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 0;
+}
+
+.population {
+    background-color: lightsalmon;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 10px;
+    border: 0;
+}
+
+.languages {
+    background-color: lightsalmon;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 10px;
+    border: 0;
+}
+
+.graph-buttons {
+    text-align: center;
+}
+
+.graph-title {
+    text-align: center;
+    font-size: 15px;
+}
+
+.graph-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+} 
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.name {
+    width: 140px;
+}
+
+.bar-wrapper {
+    width: 300px;
+    height: 20px;
+    background: #eee;
+}
+
+.bar {
+    height: 100%;
+    background: lightsalmon;
+    width: var(--width);
+}
+
+.value {
+    width: 140px;
+}
